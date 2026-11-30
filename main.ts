@@ -1,6 +1,8 @@
-// World News Daily Briefing for Sunday, 29 November 2026 (news-image-20261129).
-// Copies the verified 1024x1024 editorial briefing image (entry.png) to /output/entry.png
-// using Node 22 standard library only, with deterministic byte-identical output.
+// The world in one day: Sunday 29 November 2026 (news-image-20261129).
+// entry.png is a 1024x1024 front page: 46 dated stories, 12 drawn scenes, a numbered map,
+// a UTC timeline and a date check; dossier.json lists every story with its outlets.
+// This program copies that picture byte for byte to /output/entry.png (Node 22, no network),
+// so two runs always write identical bytes.
 //
 // Local test:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
