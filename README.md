@@ -6,8 +6,9 @@
 
 Sunday 29 November 2026 on one 1024×1024 page.
 
-- Top three: Spain's right wins a majority and Sánchez concedes; Zelensky offers a ceasefire on the current front line; Ebola deaths in DR Congo pass 6,000.
-- Nine more drawn scenes: Hormuz, Gaza, the Swiss vote, OPEC+, Shenzhou-23, Pakistan's miners, the Qatar Grand Prix, an M7.5 Aleutian earthquake and the Bondi hero.
+- Lead: Spain's right wins and Sánchez concedes, with a seat chart (PP 132 + Vox 52 = 184 of 350).
+- Next two: Zelensky offers a ceasefire on the current front line; Ebola deaths in DR Congo pass 6,000.
+- Nine more drawn scenes: Hormuz, Gaza, the Swiss vote, OPEC+, Shenzhou-23, Pakistan's miners, Ecuador's local elections, an M7.5 Aleutian earthquake and the Bondi hero.
 - A numbered world map for the twelve pictures, a UTC timeline of the day and a date check.
 - 34 one-line briefs, each naming its outlet.
 - Every story carries a label: OFFICIAL, CONFIRMED, REPORTED or CLAIM.
