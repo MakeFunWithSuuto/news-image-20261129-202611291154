@@ -1,11 +1,13 @@
-// The world in one day: Sunday 29 November 2026 (news-image-20261129).
-// entry.png is a 1024x1024 front page: 46 dated stories, 12 drawn scenes, a numbered map,
-// a UTC timeline and a date check; dossier.json lists every story with its outlets.
-// This program copies that picture byte for byte to /output/entry.png (Node 22, no network),
-// so two runs always write identical bytes.
+// Sunday 29 November 2026, the world's news on one page (make.fun bounty news-image-20261129).
 //
-// Local test:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// What the picture holds: the day's top three stories with large drawings, nine smaller drawn
+// stories, a strip of key numbers, a UTC timeline, a world map pinned 1-12 and 34 dated briefs,
+// each story labelled OFFICIAL, CONFIRMED, REPORTED or CLAIM and naming its outlet.
+//
+// What this program does: copy entry.png, unchanged, to $MAKEFUN_OUTPUT_DIR (default /output).
+// It reads no clock and no network, so every run writes the same bytes.
+//
+// Try it:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && cmp out/entry.png entry.png
 
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { closeSync, fstatSync, openSync, readSync } from 'node:fs';

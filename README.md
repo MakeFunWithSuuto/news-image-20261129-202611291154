@@ -4,7 +4,15 @@
 [![rank](https://make.fun/badge/news-image-20261129/MakeFunWithSuuto/news-image-20261129-202611291154/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/MakeFunWithSuuto/news-image-20261129-202611291154/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-One 1024×1024 front page for the world's news of Sunday 29 November 2026: 46 dated stories across 11 regions, 12 drawn scenes with a numbered map, every story labelled OFFICIAL / CONFIRMED / REPORTED / CLAIM and naming its outlet. `main.ts` copies `entry.png` to `/output/entry.png`; `dossier.json` lists every story and its sources.
+Sunday 29 November 2026 on one 1024×1024 page.
+
+- Top three: Spain's right wins a majority and Sánchez concedes; Zelensky offers a ceasefire on the current front line; Ebola deaths in DR Congo pass 6,000.
+- Nine more drawn scenes: Hormuz, Gaza, the Swiss vote, OPEC+, Shenzhou-23, Pakistan's miners, the Qatar Grand Prix, US holiday storms and the Bondi hero.
+- A numbered world map for the twelve pictures, a UTC timeline of the day and a date check.
+- 34 one-line briefs, each naming its outlet.
+- Every story carries a label: OFFICIAL, CONFIRMED, REPORTED or CLAIM.
+
+`main.ts` copies `entry.png` to `/output/entry.png` byte for byte, with no network.
 
 ## Run it
 
